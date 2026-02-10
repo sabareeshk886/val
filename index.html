@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Quest 2026 🎮</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+        <div class="progress-text" id="progressText">Stage 0/5</div>
+    </div>
+
+    <!-- Welcome Screen -->
+    <div class="screen active" id="welcomeScreen">
+        <div class="welcome-content">
+            <h1 class="glitch" data-text="Valentine's Quest">Valentine's Quest</h1>
+            <div class="subtitle">A Multi-Stage Adventure</div>
+            <div class="from-to">
+                <span class="from">From: Sabari</span>
+                <span class="separator">→</span>
+                <span class="to">To: Gayu</span>
+            </div>
+            <p class="intro-text">Complete 5 fun challenges to unlock your Valentine's surprise! 🎁</p>
+            <button class="btn-primary" onclick="startGame()">Start Adventure</button>
+        </div>
+        <div class="floating-hearts">
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+        </div>
+    </div>
+
+    <!-- Stage 1: Quiz Game -->
+    <div class="screen" id="stage1Screen">
+        <div class="stage-header">
+            <h2>Stage 1: How Well Do You Know Sabari?</h2>
+            <div class="score" id="quizScore">Score: 0/8</div>
+        </div>
+        <div class="quiz-container" id="quizContainer">
+            <!-- Quiz questions will be inserted here -->
+        </div>
+    </div>
+
+    <!-- Stage 2: Memory Matching Game -->
+    <div class="screen" id="stage2Screen">
+        <div class="stage-header">
+            <h2>Stage 2: Memory Match Challenge</h2>
+            <div class="game-stats">
+                <span id="movesCount">Moves: 0</span>
+                <span id="timerCount">Time: 0s</span>
+            </div>
+        </div>
+        <div class="memory-game" id="memoryGame">
+            <!-- Memory cards will be inserted here -->
+        </div>
+    </div>
+
+    <!-- Stage 3: Treasure Hunt -->
+    <div class="screen" id="stage3Screen">
+        <div class="stage-header">
+            <h2>Stage 3: Treasure Hunt</h2>
+            <div class="clue-progress" id="clueProgress">Clue 1/4</div>
+        </div>
+        <div class="treasure-container">
+            <div class="clue-box" id="clueBox">
+                <div class="clue-text" id="clueText"></div>
+                <input type="text" class="clue-input" id="clueInput" placeholder="Enter your answer...">
+                <button class="btn-primary" onclick="checkClue()">Submit Answer</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stage 4: Choose Your Own Adventure -->
+    <div class="screen" id="stage4Screen">
+        <div class="stage-header">
+            <h2>Stage 4: Choose Your Adventure</h2>
+        </div>
+        <div class="story-container">
+            <div class="story-text" id="storyText"></div>
+            <div class="story-choices" id="storyChoices"></div>
+        </div>
+    </div>
+
+    <!-- Stage 5: Final Puzzle -->
+    <div class="screen" id="stage5Screen">
+        <div class="stage-header">
+            <h2>Stage 5: Final Puzzle</h2>
+        </div>
+        <div class="puzzle-container">
+            <div class="puzzle-instruction">Unscramble the secret message!</div>
+            <div class="word-scramble" id="wordScramble"></div>
+            <div class="puzzle-input-container">
+                <input type="text" class="puzzle-input" id="puzzleInput" placeholder="Type the unscrambled message...">
+                <button class="btn-primary" onclick="checkPuzzle()">Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Final Reveal Screen -->
+    <div class="screen" id="finalScreen">
+        <div class="final-content">
+            <h1 class="final-title">🎉 Quest Complete! 🎉</h1>
+            <div class="final-message">
+                <p>Hey Gayu!</p>
+                <p>You made it through all 5 stages! 🎮</p>
+                <p>You're awesome, and I wanted to do something fun for Valentine's Day.</p>
+                <p>Hope you enjoyed this little adventure!</p>
+                <p class="signature">- Sabari 💝</p>
+            </div>
+
+            <!-- Valentine Question -->
+            <div class="valentine-question" id="valentineQuestion">
+                <h2 class="valentine-title">Will you be my Valentine? 💕</h2>
+                <div class="valentine-buttons">
+                    <button class="btn-yes" id="yesBtn" onclick="clickYes()">Yes! 😍</button>
+                    <button class="btn-no" id="noBtn">No 😢</button>
+                </div>
+            </div>
+
+            <!-- Love Message (hidden initially) -->
+            <div class="love-message" id="loveMessage">
+                <h1 class="love-title">I Love You! 💝</h1>
+                <p class="love-text">You make every day special, Gayu! ✨</p>
+                <p class="love-text">Happy Valentine's Day! 🌹</p>
+            </div>
+
+            <div class="confetti-container" id="confettiContainer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
